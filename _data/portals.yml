@@ -23,13 +23,13 @@ portals:
     url: "https://coderic.com/"
     arm: corporate
   financial:
-    url: "https://coderic.financial/"
+    url: "https://financial.coderic.com/"
     arm: corporate
   cloud:
     url: "https://coderic.cloud/"
     arm: corporate
   store:
-    url: "https://coderic.store/"
+    url: "https://store.coderic.com/"
     arm: corporate
   organization:
     url: "https://coderic.org/"
@@ -41,5 +41,5 @@ portals:
     url: "https://coderic.net/"
     arm: foundation
   io:
-    url: "https://coderic.io/"
+    url: "https://io.coderic.net/"
     arm: foundation
